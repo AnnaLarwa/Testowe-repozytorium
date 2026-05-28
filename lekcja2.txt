@@ -1,1 +1,1 @@
-test 2
+test 2 zmiany w kodzie na nowej gałęzi
